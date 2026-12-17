@@ -4,7 +4,7 @@ var mesos = ["gener", "febrer", "març", "abril", "maig", "juny",
 var numero = parseInt(prompt("Introdueix un número de mes (1-12):"));
 
 if (numero >= 1 && numero <= 12) {
-  alert(mesos[numero - 1]);   // l'array comença a la posició 0
+  alert(mesos[numero - 1]);  
 } else {
   alert("Número de mes no vàlid");
 }
