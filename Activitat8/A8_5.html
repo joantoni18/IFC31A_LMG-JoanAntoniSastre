@@ -6,18 +6,17 @@
   function dia(numero) {
     var dies = ["diumenge", "dilluns", "dimarts", "dimecres",
                 "dijous", "divendres", "dissabte"];
-    return dies[numero - 1];      // 1 = diumenge ... 7 = dissabte
+    return dies[numero - 1];      
   }
 
   function mes(numero) {
     var mesos = ["gener", "febrer", "març", "abril", "maig", "juny",
                  "juliol", "agost", "setembre", "octubre", "novembre", "desembre"];
-    return mesos[numero - 1];     // 1 = gener ... 12 = desembre
+    return mesos[numero - 1];     
   }
 
   var data = new Date();
 
-  // getDay() i getMonth() comencen a 0, per això se sumen +1
   document.write("Dia de la setmana: " + dia(data.getDay() + 1) + "<br>");
   document.write("Dia del mes: " + data.getDate() + "<br>");
   document.write("Mes: " + mes(data.getMonth() + 1) + "<br>");
